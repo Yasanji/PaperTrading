@@ -10,7 +10,7 @@ The code was written with AI coding assistants under my direction. The research 
 | --- | --- | --- |
 | *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies* ([SSRN](https://papers.ssrn.com/abstract=7553278), 2026) | [`signal-tests/`](signal-tests/) | [PDF](signal-tests/paper/Ratnaike_Testing_Trading_Signals.pdf) |
 | *Do Local Rebalancing Signals Predict European Equity Returns? Evidence from the UK and Germany* ([SSRN](https://papers.ssrn.com/abstract=7566720), 2026) | [`index-rebalancing/`](index-rebalancing/) | [PDF](index-rebalancing/Ratnaike_Rebalancing_UK_Germany_SSRN.pdf) |
-| *Does Rebalancing Pressure Travel? Local Signals in Canada and Australia* (working paper, 2026) | [`index-rebalancing/`](index-rebalancing/) | [PDF](index-rebalancing/ssrn2/Ratnaike_Rebalancing_Canada_Australia_SSRN.pdf) |
+| *Do Local Rebalancing Signals Predict Equity Returns? Evidence from Canada and Australia* (working paper, 2026) | [`index-rebalancing/`](index-rebalancing/) | [PDF](index-rebalancing/ssrn2/Ratnaike_Rebalancing_Canada_Australia_SSRN.pdf) |
 | *Rebuilding an Equity Volatility Surface from Public Data: Reliability and the Variance Risk Premium* ([SSRN](https://papers.ssrn.com/abstract=7664478), 2026) | [`vol/`](vol/) | [SSRN](https://papers.ssrn.com/abstract=7664478) |
 | *The Shape of a Public-Data Volatility Surface: Term-Structure Carry, and the Limits of Measuring Skew* ([SSRN](https://papers.ssrn.com/abstract=7670046), 2026) | [`vol/`](vol/) | [SSRN](https://papers.ssrn.com/abstract=7670046) |
 
@@ -21,7 +21,7 @@ The framework behind the first paper is also available as a small Python package
 | Folder | What it covers | Write-up |
 | --- | --- | --- |
 | `signal-tests/` | A pre-registered test of eleven signals in European equities and 15 futures markets, with development, crisis and hold-out periods | SSRN: *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies* |
-| `index-rebalancing/` | Whether rebalancing pressure on local signals moves equity-minus-bond returns, tested in the US, the UK, Germany, Canada and Australia | SSRN: *Does Rebalancing Pressure Travel? Local Signals in Canada and Australia* |
+| `index-rebalancing/` | Whether rebalancing pressure on local signals moves equity-minus-bond returns, tested in the US, the UK, Germany, Canada and Australia | SSRN: *Do Local Rebalancing Signals Predict Equity Returns? Evidence from Canada and Australia* |
 | `vol/` | An equity volatility surface built from listed option quotes, with pricing, greeks and risk views | SSRN: two working papers (see above) |
 | `relative-value/` | Pairs trading in European equities, from screening EURO STOXX 50 pairs to a pre-registered STOXX 600 pairs book with added sleeves | Medium: *From Pairs Trading to a Portfolio in Python*, Parts 1 to 3 |
 | `cftc-positioning/` | Speculator positioning from the CFTC Commitments of Traders reports, used only from its publication date | Working |

@@ -1,5 +1,5 @@
 ---
-title: "Does Rebalancing Pressure Travel? Local Signals in Canada and Australia"
+title: "Do Local Rebalancing Signals Predict Equity Returns? Evidence from Canada and Australia"
 author: "Yasanji Ratnaike`\\\\`{=latex} Independent researcher, London, United Kingdom`\\\\`{=latex} yasanji@icloud.com"
 date: "Working paper, October 2026"
 geometry: margin=2.4cm

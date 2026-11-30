@@ -3,7 +3,7 @@
 Code and records for two working papers:
 
 - *Do Local Rebalancing Signals Predict European Equity Returns? Evidence from the UK and Germany* ([SSRN](https://papers.ssrn.com/abstract=7566720); PDF: `Ratnaike_Rebalancing_UK_Germany_SSRN.pdf`)
-- *Does Rebalancing Pressure Travel? Local Signals in Canada and Australia* (PDF and source in `ssrn2/`)
+- *Do Local Rebalancing Signals Predict Equity Returns? Evidence from Canada and Australia* (PDF and source in `ssrn2/`)
 
 - `PREREGISTRATION.md` and `AMENDMENTS.md`: the rules, fixed before each test, and every dated change.
 - `step1_us_replication.py` to `step8_us_through_2025.py`: the replication on US data, the main UK and German tests, the hold-out and the checks, in run order.
