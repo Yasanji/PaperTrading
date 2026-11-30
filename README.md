@@ -9,7 +9,8 @@ The code was written with AI coding assistants under my direction. The research 
 | Paper | Code | PDF |
 | --- | --- | --- |
 | *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies* (SSRN working paper, 2026) | [`signal-tests/`](signal-tests/) | [PDF](signal-tests/paper/Ratnaike_Testing_Trading_Signals.pdf) |
-| *Does Rebalancing Pressure Travel? Local Signals in Canada and Australia* (SSRN working paper, 2026) | [`index-rebalancing/`](index-rebalancing/) | [PDF](index-rebalancing/ssrn2/Ratnaike_Rebalancing_Canada_Australia_SSRN.pdf) |
+| *Do Local Rebalancing Signals Predict European Equity Returns? Evidence from the UK and Germany* ([SSRN](https://ssrn.com/abstract=7566720), 2026) | [`index-rebalancing/`](index-rebalancing/) | [PDF](index-rebalancing/Ratnaike_Rebalancing_UK_Germany_SSRN.pdf) |
+| *Does Rebalancing Pressure Travel? Local Signals in Canada and Australia* (working paper, 2026) | [`index-rebalancing/`](index-rebalancing/) | [PDF](index-rebalancing/ssrn2/Ratnaike_Rebalancing_Canada_Australia_SSRN.pdf) |
 | Two working papers on volatility surfaces built from public data (SSRN, 2026) | [`vol/`](vol/) | On SSRN |
 
 The framework behind the first paper is also available as a small Python package: [signal-testing-framework](https://github.com/Yasanji/signal-testing-framework).
