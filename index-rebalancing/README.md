@@ -8,3 +8,4 @@ Code and records for the working paper *Does Rebalancing Pressure Travel? Local 
 - `audit1_data.py` to `audit3_stats.py` and `audit_v2/`: independent re-computation of the results.
 - `MAIN_RESULTS.md` and `RESULTS_LOG.md`: the results, logged as each test was run.
 - `ssrn2/`: figures for the paper.
+- `LITERATURE_REVIEW.md`: the literature on rebalancing pressure behind the paper.
