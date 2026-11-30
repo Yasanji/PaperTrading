@@ -17,7 +17,7 @@ delta1/collect.log
 delta1/oecd_rates_cache.csv
 delta1/sleeve_c_inputs.csv
 delta1/pod4/
-pairs/paper2/a4_step3_raw.pkl
+index-rebalancing/a4_step3_raw.pkl
 
 # vol: generated dashboards and runtime artifacts (rebuilt by vol/vrp/update.sh)
 vol/dashboard.html

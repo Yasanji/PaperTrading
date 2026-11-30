@@ -1,4 +1,4 @@
-# Part 6: Option payoffs (working)
+# Option strategies (working)
 
 `fly.py` runs the pre-registered weekly short iron butterfly on gold (GLD), priced from the Cboe gold volatility index, with a first stage that checks the pricing method against the Cboe S&P 500 Iron Butterfly Index (BFLY).
 

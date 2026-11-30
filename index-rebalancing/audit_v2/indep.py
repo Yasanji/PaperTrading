@@ -1,6 +1,6 @@
 """Independent re-implementation of signals, bond returns, panel and regressions for the audit.
-Only the cached raw data (a4_step3_raw.pkl) is taken from the repo. Run from the paper2 folder:
-  cd .../pt/pairs/paper2 && python ../../../audit_v2/indep.py
+Only the cached raw data (a4_step3_raw.pkl) is taken from the repo. Run from the index-rebalancing folder:
+  cd index-rebalancing && python audit_v2/indep.py
 """
 import pickle, numpy as np, pandas as pd
 

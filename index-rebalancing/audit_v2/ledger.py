@@ -1,5 +1,5 @@
 """Recompute every numeric claim of the draft with the independent pipeline (indep.py) and run extra robustness.
-Run from the paper2 folder: python ../../../audit_v2/ledger.py  -> writes audit_v2/ledger_out.txt"""
+Run from the index-rebalancing folder: python ../../../audit_v2/ledger.py  -> writes audit_v2/ledger_out.txt"""
 import sys, os, pickle, numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from indep import *

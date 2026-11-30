@@ -11,7 +11,7 @@ After large market moves, how do institutional and retail traders adjust equity 
 
 - CFTC Traders in Financial Futures, futures only, public Socrata API (publicreporting.cftc.gov, dataset gpe5-46if). Weekly 13 Jun 2006 to 6 Oct 2026, 1,061 weeks, no gaps. E-mini S&P 500 code 13874A; 10-year T-note 043602. Copies: tff_ES.csv, tff_TY.csv.
   - Asset managers net long about 28% of ES open interest (sd 10 pts; weekly change sd 3.3 pts). Non-reportables about 12% of OI (weekly change sd 1.7 pts).
-- VIX from FRED (vix.csv). S&P 500 cached in pairs/paper2/a4_step3_raw.pkl.
+- VIX from FRED (vix.csv). S&P 500 cached in index-rebalancing/a4_step3_raw.pkl.
 - Blocked from the cloud: AAII sentiment, ICI flows, Investment Association stats, APRA. User could download and attach.
 - Rejected: inferring fund rebalancing rules from daily balanced-fund NAVs. VBINX test: never-rebalance clearly rejected (286 bp/yr tracking error vs 93) but daily, monthly and band rules within 5 bp of each other. Too noisy.
 

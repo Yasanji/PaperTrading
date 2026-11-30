@@ -1,5 +1,5 @@
 """IVX on the independent panel (reusing only the battery's ivx_multi estimator), US-signal correlations, US-signal coefficients.
-Run from the paper2 folder."""
+Run from the index-rebalancing folder."""
 import sys, os, pickle, numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from indep import *

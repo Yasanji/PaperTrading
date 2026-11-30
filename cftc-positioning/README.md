@@ -1,6 +1,6 @@
-# Part 5: Flows and positioning
+# Futures positioning (CFTC)
 
-This folder covers speculators' positioning in futures, taken from the CFTC Commitments of Traders reports, and why it matters to use that data only from the date it was published. The work was first numbered Part 4 and was renumbered when the series changed.
+This folder covers speculators' positioning in futures, taken from the CFTC Commitments of Traders reports, and why it matters to use that data only from the date it was published.
 
 ## Scripts
 

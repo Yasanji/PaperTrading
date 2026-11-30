@@ -1,4 +1,4 @@
-# pairs
+# Part 1: screening and backtesting one pair
 
 The reproducible code from Part 1 of the relative value series.
 
