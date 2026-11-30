@@ -6,6 +6,7 @@ by giving them a number. Nothing here assumes a threshold or an instrument.
 Run the gateway first (see README), then:  python monitor.py
 """
 
+import os
 import json
 import time
 from pathlib import Path
@@ -15,7 +16,7 @@ from ibkr import IBKR
 # ---------------------------------------------------------------------------
 # CONFIG. Fill these in. A limit of None means "do not check this".
 # ---------------------------------------------------------------------------
-ACCOUNT = "DUT139070"            # your paper account id, e.g. "DU1234567"
+ACCOUNT = os.environ.get("IB_ACCOUNT", "")  # paper account id, set in the environment
 BASE_CCY = "EUR"   # the pair trades in EUR          # currency for the exposure and cash checks
 INTERVAL = 60             # seconds between checks
 
