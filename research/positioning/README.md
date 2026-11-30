@@ -2,7 +2,6 @@
 
 Status, 15 October 2026: design drafted, literature checked, data feasibility passed. Nothing tested. Register before any test.
 
-Design doc (Claude Docs): "Who rebalances under stress: research design", https://claude.ai/code/artifact/ebed6588-0b26-4563-9796-3140531789fd
 
 ## Question
 
@@ -42,4 +41,4 @@ Broad question with one clear answer; gap the field recognises; breadth; no erro
 2. Fix every choice and commit as the registration.
 3. Collect macro calendar (FOMC, CPI, NBER) and alternative stress measures.
 4. Run 2006-2019, then the hold-out once.
-5. Optional: learn Databricks Free Edition with this data (user to sign up; Claude prepares notebooks and files).
+5. Optional: learn Databricks Free Edition with this data (sign up, then prepare notebooks and files).

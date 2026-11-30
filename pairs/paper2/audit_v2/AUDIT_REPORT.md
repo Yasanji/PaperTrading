@@ -1,6 +1,6 @@
 # Referee audit (v2): "Rebalancing pressure outside the US: a pre-registered replication"
 
-Auditor: independent re-computation, 12 Oct 2026. Draft exported from Claude Docs (rev 12) to `draft.md`.
+Auditor: independent re-computation, 12 Oct 2026. Draft saved as `draft.md`.
 Code in this folder: `indep.py` (own re-implementation of bond returns, drift, Threshold, Calendar, last-week, momentum, US-signal merge, pooled OLS with date-clustered / HC1 / Newey-West / Driscoll-Kraay errors), `ledger.py` (every draft number plus robustness; output `ledger_out.txt`), `extra.py` (IVX via the repo estimator on my panel, US-signal checks; `extra_out.txt`), `chow.py` (full-interaction break test; `chow_out.txt`), `rolling_own.csv`. Only `a4_step3_raw.pkl` was taken from the repo as input (plus the repo's `ivx_multi` estimator in `extra.py`).
 
 **Bottom line.** All the core numbers reproduce to the third decimal place from an independent pipeline. There are no look-ahead or alignment errors. The main problems are in the framing:

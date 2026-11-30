@@ -126,5 +126,5 @@ def single(D, m, a, b, se='nw', y='y', extra=(), sig=('thr', 'cal_lw')):
 
 if __name__ == '__main__':
     D = attach_us({m: make(m) for m in EQ})
-    pickle.dump(D, open('/tmp/claude-0/-home-claude/2d43c9b6-fb2c-5daf-ac7e-d062f06e8084/scratchpad/audit_v2/D.pkl', 'wb'))
+    pickle.dump(D, open('D.pkl', 'wb'))
     r, n = ols(panel(D, ['CA', 'AU'], *MAIN)); print('pooled new', n); print(r.loc[['thr', 'cal_lw']])

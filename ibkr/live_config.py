@@ -9,7 +9,7 @@ from dataclasses import dataclass
 @dataclass
 class LiveConfig:
     # Your paper account id, starts with DU. Required.
-    account: str = "DUT139070"
+    account: str = ""
     # Contract ids for the two legs. Find them with find_conids.py, then set here.
     conid_y: int = 1322028   # Safran
     conid_x: int = 14217   # Siemens

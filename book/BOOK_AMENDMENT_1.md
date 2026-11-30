@@ -4,7 +4,7 @@ Dated 8 October 2026, after day 1 of the dry run and before any order is sent to
 
 ## 1. Pod 1 sizing
 
-At the incubation scale of 0.25, Pod 1's rates and equity index legs round to zero contracts, so only the currency legs trade. While the book trades the paper account (DUT139070), Pod 1 runs at full risk: `config.SCALE[1] = 1.0`. This tests every leg at the size the pod was designed for. Before any live order, the scale goes back to the pre-registered incubation level unless a further amendment says otherwise. Results from the paper period are reported at full risk and are not rescaled.
+At the incubation scale of 0.25, Pod 1's rates and equity index legs round to zero contracts, so only the currency legs trade. While the book trades the paper account, Pod 1 runs at full risk: `config.SCALE[1] = 1.0`. This tests every leg at the size the pod was designed for. Before any live order, the scale goes back to the pre-registered incubation level unless a further amendment says otherwise. Results from the paper period are reported at full risk and are not rescaled.
 
 ## 2. Price data
 
