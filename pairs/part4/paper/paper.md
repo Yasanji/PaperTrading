@@ -393,7 +393,7 @@ Table 3 sets out, step by step, what each part of the framework showed in this s
 
 ## Data and code availability
 
-All data are public, with sources given in Section 4. The code, the dated specifications and the log of every test are at github.com/Yasanji/PaperTrading.
+All data are public, with sources given in Section 4. The code, the dated specifications and the log of every test are at github.com/Yasanji/SystematicTradingResearch.
 
 ## References
 

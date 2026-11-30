@@ -1,6 +1,6 @@
 # PaperTrading
 
-Research and a paper trading book for systematic strategies in European equities and global futures. Every strategy here is tested under rules written down before the test is run, with separate development and hold-out periods, net of costs and point in time.
+Systematic research in European equities and global futures, and a paper trading book that runs the strategies that pass. Every strategy here is tested under rules written down before the test is run, with separate development and hold-out periods, net of costs and point in time.
 
 The code was written with AI coding assistants under my direction. The research questions, test design, pre-registered rules and interpretation of the results are my own.
 
