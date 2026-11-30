@@ -1,7 +1,7 @@
 #!/bin/bash
 # Daily vol refresh: rebuild the single Vol Desk tool (Book & P&L, Vol Surface, Monitor).
 # Run by launchd on weekday evenings after the US close (com.yasanji.vrp.plist).
-# Uses yfinance only (no IB Gateway needed). Writes vol/dashboard.html.
+# Uses yfinance only. Writes vol/dashboard.html.
 set -uo pipefail
 cd "$HOME/PaperTrading/vol" || exit 1
 source ../delta1/.venv/bin/activate

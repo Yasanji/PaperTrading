@@ -1,6 +1,6 @@
 # delta1: dividend, index and market data
 
-A private, point-in-time store for the Delta One work: EURO STOXX 50 dividends, implied dividends, index reviews and, later, the paper book.
+A private, point-in-time store for the Delta One work: EURO STOXX 50 dividends, implied dividends, index reviews and the volatility surface.
 
 ## How it works
 
@@ -33,7 +33,7 @@ STOXX DVP Calculation Guide (September 2026) and STOXX Calculation Guide (Sectio
 
 - Weights are approximate: Yahoo's free-float counts differ from STOXX's free-float factors.
 - Yahoo data is not redistributed; only the code that collects it is committed.
-- Dividend futures (FEXD) and index futures (FESX) prices are not yet collected: next sources are Interactive Brokers and Eurex settlements.
+- Dividend futures (FEXD) and index futures (FESX) prices are not yet collected; Eurex settlements are the next source.
 
 ## Dividend forecasts
 

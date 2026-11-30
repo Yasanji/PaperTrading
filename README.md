@@ -1,6 +1,6 @@
 # PaperTrading
 
-Systematic research in European equities and global futures, and a paper trading book that runs the strategies that pass. Every strategy here is tested under rules written down before the test is run, with separate development and hold-out periods, net of costs and point in time.
+Systematic research in European equities, global futures and equity options. Every strategy here is tested under rules written down before the test is run, with separate development and hold-out periods, net of costs and point in time.
 
 The code was written with AI coding assistants under my direction. The research questions, test design, pre-registered rules and interpretation of the results are my own.
 
@@ -15,10 +15,6 @@ The code was written with AI coding assistants under my direction. The research 
 | `pairs/part5/` | Speculator positioning from the CFTC Commitments of Traders reports, used only from its publication date | Working |
 | `pairs/paper2/` | Local index-rebalancing signals in UK and German equities | SSRN: *Do Local Rebalancing Signals Predict European Equity Returns? Evidence from the UK and Germany* |
 | `vol/` | An equity volatility surface built from listed option quotes, with pricing, greeks and risk views | SSRN: two working papers on public-data volatility surfaces |
-
-## Paper book
-
-Strategies that pass their tests are run in a paper trading account at Interactive Brokers, to check that the backtest survives real prices, contract sizes and execution. The code for the book is in `book/`, with the account client in `ibkr/`. It trades a paper account only.
 
 ## Running the code
 

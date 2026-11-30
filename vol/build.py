@@ -4,7 +4,7 @@ Pipeline:  fetch -> store raw -> clean -> forward -> imply -> calibrate -> calen
            -> QA -> store params/forwards/QA.  Sends nothing; market data and analytics only.
 
 Usage:
-    python build.py                 # today, SPY, into the book's delta1.db
+    python build.py                 # today, SPY, into delta1.db
     python build.py 2026-10-23 SPY  # a given date and underlying
     python build.py --db /tmp/x.db --max-expiries 12
 """

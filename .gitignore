@@ -6,23 +6,16 @@ __pycache__/
 *.pyc
 .venv/
 
-# Gateway and downloads (not part of the repo)
-clientportal.gw/
 *.zip
 
 # Runtime files
 *.log
-ibkr/live_state.json
-ibkr/peak.json
 *.pkl
 delta1/delta1.db
 delta1/.venv/
 delta1/collect.log
 delta1/oecd_rates_cache.csv
 delta1/sleeve_c_inputs.csv
-pods/pod6/vx_settles.csv
-pods/pod6/index.csv
-carry/sleeveB/data/
 delta1/pod4/
 pairs/paper2/a4_step3_raw.pkl
 
