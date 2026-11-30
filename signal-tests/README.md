@@ -41,7 +41,7 @@ Run the three scripts from the folder that holds the data. `run_tests.py` can al
 
 ## How the rewrite was checked
 
-The scripts in `original/` are the record of what was run for the paper and have not been edited. The package in `sigtests/` is a rewrite of them into classes. To check that nothing changed, both versions were run on the same data and every saved return series compared: they are identical to the last decimal place, as are the paper's statistics. `check_reproduction.py` repeats that comparison against the October 2026 outputs.
+The scripts in `original/` are the record of what was run for the paper and have not been edited. The package in `sigtests/` is a rewrite of them into classes. To check that nothing changed, both versions were run on the same synthetic data set, built in the layout of the real data, and every saved return series compared: they are identical to the last decimal place, as are the paper's statistics (the pairs test, which needs the Part 2 data files, was not part of that check). `check_reproduction.py` makes the same comparison against the outputs of the original run, where those are available.
 
 ## Data and its limits
 

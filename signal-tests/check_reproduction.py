@@ -1,7 +1,7 @@
 """Check that the rewritten code gives exactly the results of the original run.
 
-Run from the working folder that holds the original outputs (msb/), after
-`python run_tests.py all`:
+Only useful where the outputs of the original October 2026 run (msb/) are
+available. Run from that folder, after `python run_tests.py all`:
     python check_reproduction.py
 
 It compares every return series in results/ with the same series saved
@@ -101,6 +101,10 @@ def check_pence_order():
 
 
 if __name__ == "__main__":
+    if not os.path.isdir(ORIGINAL):
+        print(f"No {ORIGINAL}/ folder here: run this from the folder holding the October 2026 outputs.")
+        raise SystemExit(1)
     n = check_series()
-    check_pence_order()
+    if os.path.exists(os.path.join(ORIGINAL, "long_data.pkl")):
+        check_pence_order()
     print("\nALL IDENTICAL" if n == 0 else f"\n{n} series differ")
