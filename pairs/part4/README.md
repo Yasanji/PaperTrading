@@ -1,6 +1,6 @@
 # Part 4: What survives honest testing
 
-This folder holds the code for Part 4 of the series and for the working paper *What Survives Honest Testing? A Pre-Registered Test of Eleven Trading Signals*, in which eleven signals in European equities and global futures were each tested under rules fixed before they were run, first on a development decade (2013 to 2022), on unseen crisis years (2008 to 2012) for those that qualified, and once on a hold-out period (2023 to 2026). The rules and results are listed in `PREREGISTRATION.md`.
+This folder holds the code for Part 4 of the series and for the working paper *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies*, in which eleven signals in European equities and global futures were each tested under rules fixed before they were run, first on a development decade (2013 to 2022), on unseen crisis years (2008 to 2012) for those that qualified, and once on a hold-out period (2023 to 2026). The rules and results are listed in `PREREGISTRATION.md`.
 
 ## Run order
 
