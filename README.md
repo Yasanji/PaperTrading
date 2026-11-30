@@ -1,4 +1,4 @@
-# PaperTrading
+# Systematic trading research
 
 Systematic research in European equities, global futures and equity options. Every strategy here is tested under rules written down before the test is run, with separate development and hold-out periods, net of costs and point in time.
 
