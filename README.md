@@ -18,16 +18,7 @@ The code was written with AI coding assistants under my direction. The research 
 
 ## Paper book
 
-| Folder | What it covers |
-| --- | --- |
-| `book/` | The paper book: design, pre-registration and amendments, target positions, execution, reconciliation and a kill switch. See `book/DESIGN.md` and `book/RUNNING.md` |
-| `pods/` | Strategy pods (trend, index events, pre-dividend and others), each with its own pre-registration |
-| `ibkr/` | A small client for an Interactive Brokers **paper** account, with drawdown and exposure monitoring |
-| `delta1/` | A point-in-time store for dividends, implied dividends and index reviews |
-| `carry/` | Currency and equity carry sleeves |
-| `rebal/` | Sleeve C, a month-end rebalancing strategy, with its pre-registration and amendments |
-
-The book trades a paper account only. Order calls still send instructions to that account, so check the account, side, quantity and price before sending anything.
+Strategies that pass their tests are run in a paper trading account at Interactive Brokers, to check that the backtest survives real prices, contract sizes and execution. The code for the book is in `book/`, with the account client in `ibkr/`. It trades a paper account only.
 
 ## Running the code
 
