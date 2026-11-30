@@ -1,16 +1,47 @@
 # Signal tests
 
-This folder holds the code for the working paper *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies*, in which eleven signals in European equities and global futures were each tested under rules fixed before they were run, first on a development decade (2013 to 2022), on unseen crisis years (2008 to 2012) for those that qualified, and once on a hold-out period (2023 to 2026). The rules and results are listed in `PREREGISTRATION.md`.
+Code for the working paper *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies* ([SSRN](https://papers.ssrn.com/abstract=7553278)). Eleven signals in European equities and global futures were each tested under rules fixed before they were run: first on a development decade (2013 to 2022), then on unseen crisis years (2008 to 2012) for those that qualified, and once on a hold-out period (2023 to 2026). The rules and results are in `PREREGISTRATION.md`, and the paper is in `paper/`.
 
-## Run order
+## Layout
 
-The scripts are research code, written to run from one working directory with a `msb/` subfolder, and each reads the files written by earlier steps and saves its results as pickles in `msb/`.
+```
+sigtests/                 the package
+    sources.py            downloading raw data (Yahoo, US Treasury, OECD, Ken French, ISIN lookup)
+    transforms.py         cleaning and transformation steps (FX to euros, returns, liquidity, beta)
+    data.py               prepared data: EquityUniverse, FuturesMarkets, InterestRates, ShortInterest
+    signals.py            one class per signal, all with the same weights(i, date) method
+    backtest.py           weekly decisions, next-day trades, costs, beta hedge, volatility scaling
+    performance.py        return, volatility, Sharpe ratio, t-statistic, drawdown
+    preregistration.py    the periods and pass marks fixed on 1 October 2026
+    experiments.py        one function per kind of test: prints the table and the verdict
+    inference.py          deflated Sharpe ratio, bootstrap, Reality Check and SPA, factor alphas
+    volmanaged.py         test 11, the volatility-managed index
+    pairs.py              test 4, running the frozen pairs model
+    workspace.py          where the data files are, loaded once
+download_data.py          step 1: download and save the raw data
+run_tests.py              step 2: run the tests
+make_paper_stats.py       step 3: the statistics in Sections 4 to 8
+check_reproduction.py     compares the results with the original run
+tests/                    small checks, including that nothing looks ahead
+original/                 the scripts as they were run in October 2026, unchanged
+WALKTHROUGH.md            a guided tour of the code
+```
 
-1. **Data.** `get_long.py` (STOXX 600 prices from 2009), `get_ext.py` (equities and the 15 futures from 2004), `get_rates.py` (Treasury and OECD rates), and `map_isin.py`, which matches the FCA and AMF short-position files to the universe. The two short-position files are downloaded by hand from the FCA and AMF websites into `shorts/`. The futures positioning data comes from `../cftc-positioning/tsmom_data.py`. The pairs test uses `part2_moving_anchor.py` from `../relative-value/part2/`.
-2. **Signal tests on 2013 to 2022.** `mom_test.py`, `rev_test.py`, `si_test.py`, `pairs_dev.py` (with `model_600_long.py`), `lowvol_test.py`, `indmom_test.py`, `trend_dev.py`, `carry_test.py`, `value_eq.py`, `value_fut.py` and `volmanaged.py`.
-3. **Crisis years, 2008 to 2012.** `pre_trend.py`, `pre_lowvol.py` and `pre_mom.py`.
-4. **Hold-out, 2023 to 2026.** `holdout.py`, run once.
-5. **Checks and statistics.** `trend_etf.py` reruns trend on exchange-traded funds tracking the same markets; `sensitivity/` holds the cost, delay and borrow variants; `paper_stats.py` produces the deflated Sharpe ratios, bootstrap intervals, power table, Newey-West checks, the Reality Check and SPA tests, the factor alphas and the stress tables; `paper_figs.py` draws the paper's figures.
+## Running it
+
+```
+pip install -r requirements.txt
+python download_data.py
+python run_tests.py all
+python make_paper_stats.py
+python -m pytest tests
+```
+
+Run the three scripts from the folder that holds the data. `run_tests.py` can also run one stage at a time: `development`, `crisis`, `holdout`, `sensitivity` or `etf`.
+
+## How the rewrite was checked
+
+The scripts in `original/` are the record of what was run for the paper and have not been edited. The package in `sigtests/` is a rewrite of them into classes. To check that nothing changed, both versions were run on the same data and every saved return series compared: they are identical to the last decimal place, as are the paper's statistics. `check_reproduction.py` repeats that comparison against the October 2026 outputs.
 
 ## Data and its limits
 

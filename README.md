@@ -20,7 +20,7 @@ The framework behind the first paper is also available as a small Python package
 
 | Folder | What it covers | Write-up |
 | --- | --- | --- |
-| `signal-tests/` | A pre-registered test of eleven signals in European equities and 15 futures markets, with development, crisis and hold-out periods | SSRN: *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies* |
+| `signal-tests/` | A pre-registered test of eleven signals in European equities and 15 futures markets, with development, crisis and hold-out periods; written as a Python package (data, signal, backtest and inference classes) with a walkthrough | SSRN: *Testing Trading Signals Under Pre-Registered Rules: A Framework and Evidence from Eleven Strategies* |
 | `index-rebalancing/` | Whether rebalancing pressure on local signals moves equity-minus-bond returns, tested in the US, the UK, Germany, Canada and Australia | SSRN: *Do Local Rebalancing Signals Predict Equity Returns? Evidence from Canada and Australia* |
 | `vol/` | An equity volatility surface built from listed option quotes, with pricing, greeks and risk views | SSRN: two working papers (see above) |
 | `relative-value/` | Pairs trading in European equities, from screening EURO STOXX 50 pairs to a pre-registered STOXX 600 pairs book with added sleeves | Medium: *From Pairs Trading to a Portfolio in Python*, Parts 1 to 3 |
